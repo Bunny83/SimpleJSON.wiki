@@ -1,7 +1,7 @@
 # Classes
 
 ### Base class
- - [JSONNode]() This is the base class for all relevant classes
+ - [JSONNode](https://github.com/Bunny83/SimpleJSON/wiki/Classes:-JSONNode) This is the base class for all relevant classes
 
 ### Collection classes
  - [JSONObject]() This class represents a json object `{ }`
