@@ -1,3 +1,4 @@
+[Classes Overview](https://github.com/Bunny83/SimpleJSON/wiki/Classes)
 # JSONNode
 
 This class is the heart of the whole framework. It's the abstract base class for all the different structures that JSON can represent. Most of the time it's recommended to just use JSONNode for almost everything. It provides several abstract / virtual properties to simplify the work with json data.
