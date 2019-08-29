@@ -5,15 +5,15 @@ This class is the heart of the whole framework. It's the abstract base class for
 
 ## Properties
 ### Data Access
- - public virtual JSONNode this[int aIndex] { get; set; }
- - public virtual JSONNode this[string aKey] { get; set; }
- - public virtual int Count { get; }
- - public virtual string Value { get; set; }
+ - public virtual JSONNode [this[int aIndex] { get; set; }](https://github.com/Bunny83/SimpleJSON/wiki/Classes:-JSONNode.this%5Bint-aIndex%5D)
+ - public virtual JSONNode [this[string aKey] { get; set; }](https://github.com/Bunny83/SimpleJSON/wiki/Classes:-JSONNode.this%5Bstring-aKey%5D)
+ - public virtual int [Count { get; }](https://github.com/Bunny83/SimpleJSON/wiki/Classes:-JSONNode.Count)
+ - public virtual string [Value { get; set; }](https://github.com/Bunny83/SimpleJSON/wiki/Classes:-JSONNode.Value)
  - public virtual double AsDouble { get; set; }
  - public virtual int AsInt { get; set; }
  - public virtual float AsFloat { get; set; }
- - public virtual bool AsBool { get; set; }
  - public virtual long AsLong { get; set; }
+ - public virtual bool AsBool { get; set; }
  - public virtual JSONArray AsArray { get; }
  - public virtual JSONObject AsObject { get; }
 ### Type Checking
